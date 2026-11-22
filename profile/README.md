@@ -8,7 +8,7 @@
 
 *Forged in Code. Built to Perform.*
 
-[Website](https://obsidianrift.net) · [GitHub](https://github.com/ObsidianRiftStudios) · [Contact](mailto:support@obsidianrift.net)
+[GitHub](https://github.com/ObsidianRiftStudios) · [Contact](mailto:support@obsidianrift.net)
 
 </div>
 
