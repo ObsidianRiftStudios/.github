@@ -59,8 +59,6 @@ As projects become ready for release, information about their features, document
 
 We welcome questions, feedback, and suggestions.
 
-**Website:** https://obsidianrift.net
-
 **Email:** support@obsidianrift.net
 
 **GitHub:** https://github.com/ObsidianRiftStudios
