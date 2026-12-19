@@ -1,6 +1,6 @@
  <div align="center">
 
-![Obsidian Rift Studios](./assets/obsidian-rift-logo.png)
+![Obsidian Rift Studios](./assets/primary-logo.png)
 
 
 **Independent Software Development | Performance • Innovation • Precision**
