@@ -2,7 +2,6 @@
 
 ![Obsidian Rift Studios](./assets/obsidian-rift-logo.png)
 
-# Obsidian Rift Studios
 
 **Independent Software Development | Performance • Innovation • Precision**
 
